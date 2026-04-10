@@ -12,7 +12,8 @@ Mission: create a research report about ai in finance during 2025-2026.
 
 任务：生成一份2025-2026年份有关ai在金融领域的调查报告。
 
-![73f666fd-0c24-47c8-9220-30d5f3b48f62](C:\Users\sap\Desktop\73f666fd-0c24-47c8-9220-30d5f3b48f62.png)
+<img width="1800" height="614" alt="73f666fd-0c24-47c8-9220-30d5f3b48f62" src="https://github.com/user-attachments/assets/e68648a7-9caf-4e0f-8070-f70dac12393a" />
+
 
 ## Navigation
 
